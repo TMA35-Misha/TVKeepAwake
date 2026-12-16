@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">Периодически выполняет короткое движение касания для тестирования активности. Это не движение настоящего курсора мыши.</string>
+</resources>
